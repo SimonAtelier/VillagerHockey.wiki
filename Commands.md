@@ -16,7 +16,7 @@
 ***
 ## /vh addgame {name}
 ***
-/vh addteam {game} {name} {color} {size}
+## /vh addteam {game} {name} {color} {size}
 ***
 ## /vh addteamspawn {game} {team}
 ***
