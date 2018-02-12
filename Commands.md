@@ -64,3 +64,4 @@ Sets the villager spawn location.
 ***
 ## /vh help
 Displays the Help.
+### Arguments
