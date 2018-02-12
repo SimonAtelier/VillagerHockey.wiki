@@ -6,6 +6,7 @@
 * /vh join {game}
 * /vh kick {player} {reason}
 * /vh leave
+* /vh list
 * /vh save {game}
 * /vh setgoal {game} {team} {loc}
 * /vh setlobby
@@ -39,6 +40,10 @@ Kicks a player out of the game.
 ***
 ## /vh leave
 Leave the game.
+### Arguments
+***
+## /vh list
+List games.
 ### Arguments
 ***
 ## /vh save {game}
