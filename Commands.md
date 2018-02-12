@@ -17,14 +17,17 @@
 ## /vh addgame {name}
 Creates a new game.
 ### Arguments
+**name**
 ***
 ## /vh addteam {game} {name} {color} {size}
 Adds a team to an existing game.
 ### Arguments
+**game** **name** **color** **size**
 ***
 ## /vh addteamspawn {game} {team}
 Adds a team spawn.
 ### Arguments
+**game** **team**
 ***
 ## /vh join {game}
 Join an existing game.
