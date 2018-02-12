@@ -42,8 +42,8 @@ Sets the goal of a team.
 Sets the 'Waiting Lobby' of a game.
 ***
 ## /vh setminplayers {game} {minplayers}
-***
 Sets the minimum players needed to start the lobby count down.
+***
 ## /vh setplayingtime {game} {playingtime}
 Sets the playing time (in seconds) of a game.
 ***
