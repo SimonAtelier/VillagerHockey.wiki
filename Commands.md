@@ -13,3 +13,5 @@
 * /vh setplayingtime {game} {playingtime}
 * /vh setspawner {game}
 * /vh help
+
+### /vh addgame {name}
