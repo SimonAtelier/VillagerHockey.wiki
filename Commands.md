@@ -16,39 +16,51 @@
 ***
 ## /vh addgame {name}
 Creates a new game.
+### Arguments
 ***
 ## /vh addteam {game} {name} {color} {size}
 Adds a team to an existing game.
+### Arguments
 ***
 ## /vh addteamspawn {game} {team}
 Adds a team spawn.
+### Arguments
 ***
 ## /vh join {game}
 Join an existing game.
+### Arguments
 ***
 ## /vh kick {player} {reason}
 Kicks a player out of the game.
+### Arguments
 ***
 ## /vh leave
 Leave the game.
+### Arguments
 ***
 ## /vh save {game}
 Saves a game.
+### Arguments
 ***
 ## /vh setgoal {game} {team} {loc}
 Sets the goal of a team.
+### Arguments
 ***
 ## /vh setlobby
 Sets the 'Waiting Lobby' of a game.
+### Arguments
 ***
 ## /vh setminplayers {game} {minplayers}
 Sets the minimum players needed to start the lobby count down.
+### Arguments
 ***
 ## /vh setplayingtime {game} {playingtime}
 Sets the playing time (in seconds) of a game.
+### Arguments
 ***
 ## /vh setspawner {game}
 Sets the villager spawn location.
+### Arguments
 ***
 ## /vh help
 Displays the Help.
