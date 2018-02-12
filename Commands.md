@@ -1,1 +1,3 @@
 # Commands
+
+/vh addgame {name}
