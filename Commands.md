@@ -9,3 +9,5 @@
 * /vh save {game}
 * /vh setgoal {game} {team} {loc}
 * /vh setlobby
+* /vh setminplayers {game} {minplayers}
+* /vh setplayingtime {game} {playingtime}
