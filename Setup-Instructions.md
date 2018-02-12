@@ -9,3 +9,7 @@
 8. Playing time
 9. Minumum players
 10. Save
+
+***
+
+## Place Join Sign##
