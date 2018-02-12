@@ -11,3 +11,5 @@
 * /vh setlobby
 * /vh setminplayers {game} {minplayers}
 * /vh setplayingtime {game} {playingtime}
+* /vh setspawner {game}
+* /vh help
