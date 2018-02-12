@@ -13,3 +13,5 @@
 ***
 
 ## Place Join Sign ##
+First line: vh <br />
+Second line: {game}
