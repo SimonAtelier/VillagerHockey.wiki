@@ -1,7 +1,7 @@
 # Commands
 
 * [/vh addgame](#vh-addgame-name)
-* [/vh addteam](#vh-addteam-game-name-color-size)
+* [/vh addteam](#vh-addteam-game-name-color)
 * [/vh addteamspawn](#vh-addteamspawn-game-team)
 * [/vh join](#vh-join-game)
 * [/vh kick](#vh-kick-player-reason)
@@ -24,7 +24,7 @@ Creates a new game.
 
 ***
 
-## /vh addteam {game} {name} {color} {size}
+## /vh addteam {game} {name} {color}
 Adds a team to an existing game.
 ### Arguments
 **game** **name** **color** **size**
