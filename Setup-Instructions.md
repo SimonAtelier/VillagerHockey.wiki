@@ -1,4 +1,11 @@
-## Setup a game (single server)
+## Setup plugin
+1. Download the source from Github and compile it into a jar file.
+2. Move the jar file into the plugin folder of your server.
+3. Start your server and the plugin will be activated.
+
+***
+
+## Setup game (single server)
 1. Import your map with Multiverse-Core.
 2. Start with the **/vh addgame** command to create a new game.
 3. Add two teams to your game with the **/vh addteam** command.
