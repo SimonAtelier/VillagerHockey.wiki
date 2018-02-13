@@ -2,6 +2,7 @@
 1. Download the source from Github and compile it into a jar file.
 2. Move the jar file into the plugin folder of your server.
 3. Start your server and the plugin will be activated.
+4. Go on with the setup game instructions.
 
 ***
 
