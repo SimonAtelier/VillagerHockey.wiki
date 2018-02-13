@@ -15,7 +15,7 @@
 6. Goals
 7. Set the 'Waiting Lobby' location by standing at the specified location and executing **/vh setlobby**.
 8. Set the playing time (in seconds) of the game with **/vh setplayingtime**.
-9. Set the minimum amount of players needed to start the lobby count down with **/vh setminplayers**.
+9. Set the minimum amount of players needed to start the count down of the 'Waiting Lobby' by executing **/vh setminplayers**.
 10. Save your setup with **/vh save**.
 
 ***
