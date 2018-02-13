@@ -1,4 +1,7 @@
 # Team Colors
+## Villager Hockey team colors
+Every villager hockey team has it's own color. There are 16 different colors available.
+## Available colors 
 * **BLACK** (rgb(0, 0, 0))
 * **DARK_BLUE** (rgb(0, 0, 170))
 * **DARK_GREEN** (rgb(0, 170, 0))
