@@ -27,7 +27,7 @@ Creates a new game.
 ## /vh addteam {game} {name} {color}
 Adds a team to an existing game.
 ### Arguments
-**game** **name** **color** **size**
+**game** **name** **color**
 
 ***
 
