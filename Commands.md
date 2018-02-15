@@ -14,6 +14,7 @@
 * [/vh setplayingtime](#vh-setplayingtime-game-playingtime)
 * [/vh setspawner](#vh-setspawner-game)
 * [/vh help](#vh-help)
+* [/vh start](#vh-start-game)
 
 ***
 
@@ -100,4 +101,10 @@ Sets the villager spawn location.
 
 ## /vh help
 Displays the Help.
+### Arguments
+
+***
+
+## /vh start {game}
+Sets the state of the game to waiting.
 ### Arguments
