@@ -30,7 +30,7 @@ Adds a team to an existing game.
 ### Arguments
 **game:** the game to add the team to<br />
 **name:** the name of the team to add<br />
-**color:** the color of the team
+**color:** the color of the team (@see [Team Colors](https://github.com/SimonAtelier/Villager_Hockey/wiki/Team-Colors)
 
 ***
 
