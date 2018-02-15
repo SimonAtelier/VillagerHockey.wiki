@@ -11,7 +11,7 @@
 2. Start with the `/vh addgame` command to create a new game.
 3. Add two teams to your game with the `/vh addteam` command.
 4. Next, you have to set the spawn locations for the teams. This is done by standing on the specific location and executing the `/vh addteamspawn` command. The number of team spawns also specifies the maximum amount of players per team.
-5. Set the villager spawner location by standing at the center of your arena and executing **/vh setspawner**.
+5. Set the villager spawner location by standing at the center of your arena and executing `/vh setspawner`.
 6. Now you have to set a goal for each team. This is the most difficult part of the setup.
 Keep in mind that the goal for the team is the goal the team has to shoot and **NOT** the goal the team keeps.
 So the goal of a team is usually on the opposite side of the spawns.
