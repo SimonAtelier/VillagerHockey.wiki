@@ -21,21 +21,24 @@
 ## /vh addgame {name}
 Creates a new game.
 ### Arguments
-**name**
+**name:** the name of the new game to add
 
 ***
 
 ## /vh addteam {game} {name} {color}
 Adds a team to an existing game.
 ### Arguments
-**game** **name** **color**
+**game:** the game to add the team to<br />
+**name:** the name of the team to add<br />
+**color:** the color of the team
 
 ***
 
 ## /vh addteamspawn {game} {team}
 Adds a team spawn.
 ### Arguments
-**game** **team**
+**game:** <br />
+**team:** <br />
 
 ***
 
