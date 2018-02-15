@@ -46,32 +46,38 @@ Join an existing game.
 ***
 
 ## /vh kick {player} {reason}
-Kicks a player out of the game.
+Kicks a specified player out of the game.
 ### Arguments
-
+**player:** the name of the player to kick<br />
+**reason:** the reason displayed to the player
 ***
 
 ## /vh leave
-Leave the game.
+With this command a player can leave the game. 
 ### Arguments
+**No arguments.**
 
 ***
 
 ## /vh list
-List games.
+List all games.
 ### Arguments
+**No arguments.**
 
 ***
 
 ## /vh save {game}
 Saves a game.
 ### Arguments
+**game:** the nam of the game to save 
 
 ***
 
 ## /vh setgoal {game} {team} {loc}
 Sets the goal of a team.
 ### Arguments
+**game:**<br />
+**team:**<br />
 
 ***
 
