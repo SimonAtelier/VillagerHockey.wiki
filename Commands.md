@@ -35,16 +35,17 @@ Adds a team to an existing game.
 ***
 
 ## /vh addteamspawn {game} {team}
-Adds a team spawn.
+Adds a team spawn to an existing team.
 ### Arguments
-**game:** <br />
-**team:** <br />
+**game:** the game that already contains the team<br />
+**team:** the name of the team to add (used for game messages)<br />
 
 ***
 
 ## /vh join {game}
 Join an existing game.
 ### Arguments
+**game** the name of the game to join
 
 ***
 
@@ -53,6 +54,7 @@ Kicks a specified player out of the game.
 ### Arguments
 **player:** the name of the player to kick<br />
 **reason:** the reason displayed to the player
+
 ***
 
 ## /vh leave
@@ -81,39 +83,47 @@ Sets the goal of a team.
 ### Arguments
 **game:**<br />
 **team:**<br />
+**loc:**
 
 ***
 
 ## /vh setlobby {game}
 Sets the 'Waiting Lobby' of a game.
 ### Arguments
+**game:** the name of the game to set the lobby for
 
 ***
 
 ## /vh setminplayers {game} {minplayers}
 Sets the minimum players needed to start the lobby count down.
 ### Arguments
+**game:**<br />
+**minplayers:**
 
 ***
 
 ## /vh setplayingtime {game} {playingtime}
 Sets the playing time (in seconds) of a game.
 ### Arguments
+**game:**<br />
+**playingtime**
 
 ***
 
 ## /vh setspawner {game}
 Sets the villager spawn location.
 ### Arguments
+**game:**<br / >
 
 ***
 
 ## /vh help
 Displays the Help.
 ### Arguments
-
+**No arguments.**
 ***
 
 ## /vh start {game}
 Sets the state of the game to waiting.
 ### Arguments
+**game:** the name of the game to start
