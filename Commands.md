@@ -21,7 +21,7 @@
 ## /vh addgame {name}
 Creates a new game.
 ### Arguments
-**name:** the name of the new game to add
+**name:** the name of the new game
 
 ***
 
@@ -39,14 +39,14 @@ Adds a team to an existing game.
 Adds a team spawn to an existing team.
 ### Arguments
 **game:** the game that already contains the team<br />
-**team:** the name of the team to add (used for game messages)<br />
+**team:** the name of the team to add the spawn to<br />
 
 ***
 
 ## /vh join {game}
 Join an existing game.
 ### Arguments
-**game** the name of the game to join
+**game:** the name of the game to join
 
 ***
 
@@ -75,17 +75,17 @@ List all games.
 ## /vh save {game}
 Saves a game.
 ### Arguments
-**game:** the nam of the game to save 
+**game:** the name of the game to save 
 
 ***
 
 ## /vh setgoal {game} {team} {loc}
 Sets the goal of a team.
 ### Arguments
-**game:**<br />
-**team:**<br />
-**loc:**
-
+**game:** the game containing the team<br />
+**team:** the team to set the goal for<br />
+**loc:** the location id (loc1 or loc2)
+**Example:** `/vh setgoal FooArena Yellow loc1`
 ***
 
 ## /vh setlobby {game}
@@ -96,25 +96,25 @@ Sets the 'Waiting Lobby' of a game.
 ***
 
 ## /vh setminplayers {game} {minplayers}
-Sets the minimum players needed to start the lobby count down.
+Sets the minimum players needed to start the lobby count down of a specified game.
 ### Arguments
-**game:**<br />
-**minplayers:**
+**game:** the specified game<br />
+**minplayers:** the minimum amount of players needed to start
 
 ***
 
 ## /vh setplayingtime {game} {playingtime}
-Sets the playing time (in seconds) of a game.
+Sets the playing time (in seconds) of a specified game.
 ### Arguments
-**game:**<br />
-**playingtime**
+**game:** the specified game<br />
+**playingtime:** the playing time in seconds
 
 ***
 
 ## /vh setspawner {game}
-Sets the villager spawn location.
+Sets the villager spawn location for a specified game.
 ### Arguments
-**game:**<br / >
+**game:** the specified game<br / >
 
 ***
 
