@@ -21,6 +21,7 @@ For each goal you have to define an area by setting two locations (lower left co
 8. Set the playing time (in seconds) of the game with `/vh setplayingtime`.
 9. Set the minimum amount of players needed to start the count down of the 'Waiting Lobby' by executing `/vh setminplayers`.
 10. Save your setup with `/vh save`.
+11. Change the game state from 'Stopped' to 'Waiting' with `/vh start`
 
 ***
 
