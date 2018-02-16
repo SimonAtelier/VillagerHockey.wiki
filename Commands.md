@@ -15,6 +15,7 @@
 * [/vh setspawner](#vh-setspawner-game)
 * [/vh help](#vh-help)
 * [/vh start](#vh-start-game)
+* [/vh stop](#vh-stop-game)
 
 ***
 
@@ -123,9 +124,17 @@ Sets the villager spawn location for a specified game.
 Displays the Help.
 ### Arguments
 **No arguments.**
+
 ***
 
 ## /vh start {game}
 Sets the state of the game to waiting.
 ### Arguments
 **game:** the name of the game to start
+
+***
+
+## /vh stop {game}
+Stops a specified game.
+### Arguments
+**game:** the name of the game to stop
