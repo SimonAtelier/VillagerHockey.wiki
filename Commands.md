@@ -84,8 +84,9 @@ Sets the goal of a team.
 ### Arguments
 **game:** the game containing the team<br />
 **team:** the team to set the goal for<br />
-**loc:** the location id (loc1 or loc2)
+**loc:** the location id (loc1 or loc2)<br />
 **Example:** `/vh setgoal FooArena Yellow loc1`
+
 ***
 
 ## /vh setlobby {game}
