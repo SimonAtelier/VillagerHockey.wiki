@@ -1,3 +1,7 @@
+## Default Configuration
+
+***
+
 ```yaml
 ###################################
 ## VILLAGER HOCKEY CONFIGURATION ##
