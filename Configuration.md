@@ -1,3 +1,4 @@
+```yaml
 <pre>
 ###################################
 ## VILLAGER HOCKEY CONFIGURATION ##
@@ -161,3 +162,4 @@ titles:
     # The time how long the subtitle will stay (in seconds)
     subtitle-stay-time: 15
 </pre>
+```
