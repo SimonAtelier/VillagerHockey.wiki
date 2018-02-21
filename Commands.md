@@ -116,7 +116,7 @@ Sets the playing time (in seconds) of a specified game.
 ## /vh setspawner {game}
 Sets the villager spawn location for a specified game.
 ### Arguments
-**game:** the specified game<br / >
+**game:** the specified game<br />
 
 ***
 
