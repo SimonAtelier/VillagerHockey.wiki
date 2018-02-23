@@ -60,3 +60,7 @@ NOTE: Implement Herobrine as feature?
 NOTE:
 
 ***
+
+**Nur keine Eile!** Gewinne ein Spiel ohne zu sprinten.<br />
+**Do not rush**<br />
+NOTE:
