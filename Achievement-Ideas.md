@@ -1,4 +1,3 @@
 VillagerHockey Errungenschaften (Erfolge)
 
-# Neuling
-Spiele VillagerHockey zum ersten Mal.
+* **Neuling** Spiele VillagerHockey zum ersten Mal.
