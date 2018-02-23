@@ -49,6 +49,6 @@
 ***
 
 **Ein-Mann-Armee** Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.<br />
-**One Man Army**<br />
+**One Man Army**
 
 ***
