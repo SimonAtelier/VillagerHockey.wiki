@@ -56,7 +56,7 @@ NOTE: Implement Herobrine as feature?
 ***
 
 **Ein-Mann-Armee** Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.<br />
-**One Man Army**<br /> Win a game against a majority.
+**One Man Army** Win a game against a majority.<br /> 
 NOTE:
 
 ***
