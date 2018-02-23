@@ -21,7 +21,7 @@ NOTE: none
 
 **Taktiker** Chatte mit deinem Team.<br />
 **Maneuverer** Chat with your team.<br />
-**NOTE:** Team chat is not implemented yet.
+NOTE: Team chat is not implemented yet.
 
 ***
 
