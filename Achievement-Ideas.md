@@ -23,6 +23,6 @@
 ***
 
 **Raufbold** Schlage deine eigenen Teammitglieder ? mal.<br />
-**Rowdy** Hit your own team mates ? times
+**Rowdy** Hit your own team mates ? times.
 
 ***
