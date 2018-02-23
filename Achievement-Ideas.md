@@ -27,35 +27,36 @@ NOTE: none
 
 **Raufbold** Schlage deine eigenen Teammitglieder ? mal.<br />
 **Rowdy** Hit your own team mates ? times.<br />
-**NOTE:** none
+NOTE: none
 
 ***
 
 **Dribbelkönig** Schlage den Puck ? mal in Folge.<br />
 **Dribbling King** Shoot the puck ? times in a row.<br />
-**NOTE:** none
+NOTE: none
 
 ***
 
 **Chamäleon**<br />
 **Chameleon**<br />
-**NOTE:** Teamfarben?
+NOTE: Teamfarben?
 
 ***
 
 **Torwart**<br />
 **Goalkeeper**<br />
-**NOTE:** Bestimmte Zeit im Tor oder in der nähe des Tors?
+NOTE: Bestimmte Zeit im Tor oder in der nähe des Tors?
 
 ***
 
 **Mythen-Jäger** Schlage den Puck mit dem Namen _Herobrine_.<br />
 **Mythbuster**<br />
-**NOTE:** Implement Herobrine as feature?
+NOTE: Implement Herobrine as feature?
 
 ***
 
 **Ein-Mann-Armee** Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.<br />
-**One Man Army**
+**One Man Army**<br />
+NOTE:
 
 ***
