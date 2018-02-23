@@ -47,3 +47,8 @@
 **NOTE:** Implement Herobrine as feature?
 
 ***
+
+**Ein-Mann-Armee** Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.<br />
+**One Man Army**<br />
+
+***
