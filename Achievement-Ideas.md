@@ -28,4 +28,6 @@
 ***
 
 **Dribbelkönig** Schlage den Puck ? mal in Folge.<br />
-**Dribbling King**
+**Dribbling King** Shoot the puck ? times in a row.
+
+***
