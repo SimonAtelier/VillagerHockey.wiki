@@ -171,5 +171,5 @@ titles:
     # Subtitle Stay time
     # type: int
     # The time how long the subtitle will stay (in seconds)
-subtitle-stay-time: 15
+    subtitle-stay-time: 15
 ```
