@@ -2,17 +2,20 @@
 # Ideen für Achievements:
 
 **Neuling** Spiele VillagerHockey zum ersten Mal.<br />
-**Newcomer** Play VillagerHockey for the first time.
+**Newcomer** Play VillagerHockey for the first time.<br />
+NOTE: none
 
 ***
 
 **Der erste Kontakt** Schlage den Puck zum ersten Mal.<br />
-**First Contact** Shoot the puck for the first time.
+**First Contact** Shoot the puck for the first time.<br />
+NOTE: none
 
 ***
 
 **Schlechter Handel** Führe einen Rechtsklick auf einen Villager aus.<br />
-**Bad Trade** Right click a villager.
+**Bad Trade** Right click a villager.<br />
+NOTE: none
 
 ***
 
@@ -23,16 +26,20 @@
 ***
 
 **Raufbold** Schlage deine eigenen Teammitglieder ? mal.<br />
-**Rowdy** Hit your own team mates ? times.
+**Rowdy** Hit your own team mates ? times.<br />
+**NOTE:** none
 
 ***
 
 **Dribbelkönig** Schlage den Puck ? mal in Folge.<br />
-**Dribbling King** Shoot the puck ? times in a row.
+**Dribbling King** Shoot the puck ? times in a row.<br />
+**NOTE:** none
 
 ***
 
-**Cameleon** Teamfarben?
+**Chamäleon**<br />
+**Chameleon**<br />
+**NOTE:** Teamfarben?
 
 ***
 
