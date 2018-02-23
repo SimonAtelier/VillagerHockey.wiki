@@ -43,6 +43,7 @@
 ***
 
 **Mythen-Jäger** Schlage den Puck mit dem Namen _Herobrine_.<br />
-**Mythbuster**
+**Mythbuster**<br />
+**NOTE:** Implement Herobrine as feature?
 
 ***
