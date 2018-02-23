@@ -16,7 +16,18 @@ lobby-time: 60
 
 # Lobby gamemode
 # type: String
+# The game mode of the waiting lobby
 lobby-gamemode: "ADVENTURE"
+
+# Auto balance enabled
+# type: boolean
+# Determines if the players can select a team or not (if false players can select a team)
+auto-balance-enabled: false
+
+# Achievements enabled
+# type: boolean
+# Determines if the achievements features is used or not (used if true)
+achievements-enabled: false
 
 # Villager AI
 # type: boolean
@@ -160,5 +171,5 @@ titles:
     # Subtitle Stay time
     # type: int
     # The time how long the subtitle will stay (in seconds)
-    subtitle-stay-time: 15
+subtitle-stay-time: 15
 ```
