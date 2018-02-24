@@ -3,3 +3,4 @@
 * Custom team colors (16 colors available)
 * Custom villager names
 * Team selection GUI
+* Teamchat
