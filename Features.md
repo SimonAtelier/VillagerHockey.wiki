@@ -4,4 +4,4 @@
 * Custom villager name
 * Random custom villager names
 * Team selection GUI
-* Teamchat and Ingamechat
+* Teamchat
