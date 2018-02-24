@@ -50,7 +50,7 @@ NOTE: Bestimmte Zeit im Tor oder in der nähe des Tors?
 ***
 
 **Mythen-Jäger** Schlage den Puck mit dem Namen _Herobrine_.<br />
-**Mythbuster**<br />
+**Mythbuster** Shoot the puck named _Herobrine_.<br />
 NOTE: Implement Herobrine as feature?
 
 ***
