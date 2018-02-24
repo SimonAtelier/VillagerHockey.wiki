@@ -8,3 +8,4 @@
 ## Features
 * Custom amount of players per team
 * Custom team colors (16 color available)
+* Custom villager names
