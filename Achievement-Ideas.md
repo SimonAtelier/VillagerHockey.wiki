@@ -11,7 +11,7 @@ This is a collection of different ideas for **Achievements**.
 |5|**Rowdy**|Hit your own team mates ? times.|?||
 |6|**Dribbling King**|Shoot the puck ? times in a row.|?||
 |7|**Chameleon**|Teamcolors ?|?||
-|9|**Goalkeeper**|?|?||
+|9|**Goalkeeper**|Stay in goal for a specific time.|?|How long?|
 |10|**Mythbuster**|Shoot the puck named _Herobrine_.|?||
 |11|**One Man Army**|Win a game against a majority.|?||
 |12|**Do not rush**|Win a game without sprint.|?||
