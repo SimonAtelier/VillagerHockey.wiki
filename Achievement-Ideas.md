@@ -2,34 +2,21 @@ This is a collection of different ideas for **Achievements**.
 
 ## Achievements
 
-|Id|Achievement|In-game description|Actual requirement|Properties|
+|Id|Achievement|In-game description|Actual requirement|
 |--|--|--|--|--|
-|1|**Necomer**|Play Villager Hockey for the first time.|?|?|
-|2|**First Contact**|Shoot the puck for the first time.|?|?|
-
+|1|**Necomer**|Play Villager Hockey for the first time.|?|
+|2|**First Contact**|Shoot the puck for the first time.|?|
+|3|**Bad Trade**|Right click a villager.|?|
+|4|**Maneuverer**|Chat with your team.|?|
+|5|**Rowdy**|Hit your own team mates ? times.|?|
 
 ## VillagerHockey Errungenschaften (Erfolge)
 **Neuling** Spiele VillagerHockey zum ersten Mal.<br />
 **Der erste Kontakt** Schlage den Puck zum ersten Mal.<br />
-**First Contact** Shoot the puck for the first time.<br />
-NOTE: none
-
-***
-
 **Schlechter Handel** Führe einen Rechtsklick auf einen Villager aus.<br />
-**Bad Trade** Right click a villager.<br />
-NOTE: none
-
-***
-
 **Taktiker** Chatte mit deinem Team.<br />
-**Maneuverer** Chat with your team.<br />
-NOTE: Team chat is not implemented yet.
-
-***
-
 **Raufbold** Schlage deine eigenen Teammitglieder ? mal.<br />
-**Rowdy** Hit your own team mates ? times.<br />
+
 NOTE: none
 
 ***
