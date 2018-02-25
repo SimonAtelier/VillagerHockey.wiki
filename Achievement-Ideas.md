@@ -17,17 +17,19 @@ This is a collection of different ideas for **Achievements**.
 |12|**Do not rush**|Win a game without sprint.|?|
 |13|**Loyalty**|Play ? games with the same team color.|?|
 
-
 ## Villager-Hockey Errungenschaften (Erfolge)
-**Neuling** Spiele VillagerHockey zum ersten Mal.<br />
-**Der erste Kontakt** Schlage den Puck zum ersten Mal.<br />
-**Schlechter Handel** Führe einen Rechtsklick auf einen Villager aus.<br />
-**Taktiker** Chatte mit deinem Team.<br />
-**Raufbold** Schlage deine eigenen Teammitglieder ? mal.<br >
-**Dribbelkönig** Schlage den Puck ? mal in Folge.<br />
-**Chamäleon**<br />
-**Torwart**<br />
-**Mythen-Jäger** Schlage den Puck mit dem Namen _Herobrine_.<br />
-**Ein-Mann-Armee** Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.<br />
-**Nur keine Eile!** Gewinne ein Spiel ohne zu sprinten.<br />
-**Treue** Spiele ? Spiele mit der selben Teamfarbe.<br />
+
+|Id|Erfolg|Beschreibung|Aufgabe|
+|--|--|--|--|
+|1|**Neuling**|Spiele VillagerHockey zum ersten Mal.|?|
+|2|**Der erste Kontakt**|Schlage den Puck zum ersten Mal.|?|
+|3|**Schlechter Handel**|Führe einen Rechtsklick auf einen Villager aus.|?|
+|4|**Taktiker***|Chatte mit deinem Team.|?|
+|5|**Raufbold**|Schlage deine eigenen Teammitglieder ? mal.|?|
+|6|**Dribbelkönig**|Schlage den Puck ? mal in Folge.|?|
+|7|**Chamäleon**|Teamcolors ?|?|
+|9|**Torwart**|Stehe eine bestimmte Zeit im Tor.|?|
+|10|**Mythen-Jäger**|Schlage den Puck mit dem Namen _Herobrine_.|?|
+|11|**Ein-Mann-Armee**|Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.|?|
+|12|**Nur keine Eile!**| Gewinne ein Spiel ohne zu sprinten.|?|
+|13|**Treue**|Spiele ? Spiele mit der selben Teamfarbe.|?|
