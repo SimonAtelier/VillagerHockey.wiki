@@ -4,7 +4,7 @@ This is a collection of different ideas for **Achievements**.
 
 |Id|Achievement|In-game description|Actual requirement|Note|
 |--|--|--|--|--|
-|1|**Necomer**|Play Villager Hockey for the first time.|?||
+|1|**Necomer / Newby**|Play Villager Hockey for the first time.|?||
 |2|**First Contact**|Shoot the puck for the first time.|?||
 |3|**Bad Trade**|Right click a villager.|?||
 |4|**Maneuverer**|Chat with your team.|?||
