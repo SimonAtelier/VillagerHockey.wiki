@@ -24,7 +24,7 @@ This is a collection of different ideas for **Achievements**.
 |1|**Neuling**|Spiele VillagerHockey zum ersten Mal.|?|
 |2|**Der erste Kontakt**|Schlage den Puck zum ersten Mal.|?|
 |3|**Schlechter Handel**|Führe einen Rechtsklick auf einen Villager aus.|?|
-|4|**Taktiker***|Chatte mit deinem Team.|?|
+|4|**Taktiker**|Chatte mit deinem Team.|?|
 |5|**Raufbold**|Schlage deine eigenen Teammitglieder ? mal.|?|
 |6|**Dribbelkönig**|Schlage den Puck ? mal in Folge.|?|
 |7|**Chamäleon**|Teamcolors ?|?|
