@@ -17,6 +17,7 @@ This is a collection of different ideas for **Achievements**.
 |12|**Do not rush**|Win a game without sprint.|?||
 |13|**Loyalty**|Play ? games with the same team color.|?||
 |14|**Fair Play**|Win a game without hitting members of the opposite team.|?||
+|15|**Buddies**|Play a game with the same team.|?||
 
 ## Villager-Hockey Errungenschaften (Erfolge)
 
