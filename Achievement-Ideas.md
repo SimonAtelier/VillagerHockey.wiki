@@ -65,6 +65,8 @@ NOTE:
 **Do not rush**<br />
 NOTE:
 
+***
+
 **Treue** Spiele ? Spiele mit der selben Teamfarbe.<br />
 **Loyalty** Play ? games with the same team color.<br />
 NOTE:
