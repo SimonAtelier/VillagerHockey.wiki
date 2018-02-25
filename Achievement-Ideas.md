@@ -1,13 +1,14 @@
+This is a collection of different ideas for **Achievements**.
+
+## Achievements
+
+|Id|Achievement|In-game description|Actual requirement|Properties|
+|--|--|--|--|--|
+|1|**Necomer**|Play Villager Hockey for the first time.|?|?|
+|2|**First Contact**|Shoot the puck for the first time.|?|?|
+
+
 ## VillagerHockey Errungenschaften (Erfolge)
-# Ideen für Achievements:
-
-|Id|Achievement|In-game description|Actual requirement|
-|--|--|--|--|
-|1|**Necomer**|Play Villager Hockey for the first time.||
-|2|**First Contact**|Shoot the puck for the first time.||
-
-
-
 **Neuling** Spiele VillagerHockey zum ersten Mal.<br />
 **Der erste Kontakt** Schlage den Puck zum ersten Mal.<br />
 **First Contact** Shoot the puck for the first time.<br />
