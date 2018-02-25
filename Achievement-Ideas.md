@@ -14,7 +14,8 @@ This is a collection of different ideas for **Achievements**.
 |9|**Goalkeeper**|?|?|
 |10|**Mythbuster**|Shoot the puck named _Herobrine_.|?|
 |11|**One Man Army**|Win a game against a majority.|?|
-|12|**Do not rush**|Win a game without sprint|?|
+|12|**Do not rush**|Win a game without sprint.|?|
+|13|**Loyalty**|Play ? games with the same team color.|?|
 
 
 ## VillagerHockey Errungenschaften (Erfolge)
@@ -30,5 +31,3 @@ This is a collection of different ideas for **Achievements**.
 **Ein-Mann-Armee** Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.<br />
 **Nur keine Eile!** Gewinne ein Spiel ohne zu sprinten.<br />
 **Treue** Spiele ? Spiele mit der selben Teamfarbe.<br />
-**Loyalty** Play ? games with the same team color.<br />
-NOTE:
