@@ -13,30 +13,22 @@ This is a collection of different ideas for **Achievements**.
 |7|**Chameleon**|Teamcolors ?|?|
 |9|**Goalkeeper**|?|?|
 |10|**Mythbuster**|Shoot the puck named _Herobrine_.|?|
+|11|**One Man Army**|Win a game against a majority.|?|
+|12|**Do not rush**|Win a game without sprint|?|
+
 
 ## VillagerHockey Errungenschaften (Erfolge)
 **Neuling** Spiele VillagerHockey zum ersten Mal.<br />
 **Der erste Kontakt** Schlage den Puck zum ersten Mal.<br />
 **Schlechter Handel** Führe einen Rechtsklick auf einen Villager aus.<br />
 **Taktiker** Chatte mit deinem Team.<br />
-**Raufbold** Schlage deine eigenen Teammitglieder ? mal.<br 
+**Raufbold** Schlage deine eigenen Teammitglieder ? mal.<br >
 **Dribbelkönig** Schlage den Puck ? mal in Folge.<br />
 **Chamäleon**<br />
 **Torwart**<br />
 **Mythen-Jäger** Schlage den Puck mit dem Namen _Herobrine_.<br />
-
 **Ein-Mann-Armee** Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.<br />
-**One Man Army** Win a game against a majority.<br /> 
-NOTE:
-
-***
-
 **Nur keine Eile!** Gewinne ein Spiel ohne zu sprinten.<br />
-**Do not rush**<br />
-NOTE:
-
-***
-
 **Treue** Spiele ? Spiele mit der selben Teamfarbe.<br />
 **Loyalty** Play ? games with the same team color.<br />
 NOTE:
