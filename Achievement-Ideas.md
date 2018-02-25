@@ -2,21 +2,21 @@ This is a collection of different ideas for **Achievements**.
 
 ## Villager-Hockey Achievements
 
-|Id|Achievement|In-game description|Actual requirement|
+|Id|Achievement|In-game description|Actual requirement|Note|
 |--|--|--|--|
-|1|**Necomer**|Play Villager Hockey for the first time.|?|
-|2|**First Contact**|Shoot the puck for the first time.|?|
-|3|**Bad Trade**|Right click a villager.|?|
-|4|**Maneuverer**|Chat with your team.|?|
-|5|**Rowdy**|Hit your own team mates ? times.|?|
-|6|**Dribbling King**|Shoot the puck ? times in a row.|?|
-|7|**Chameleon**|Teamcolors ?|?|
-|9|**Goalkeeper**|?|?|
-|10|**Mythbuster**|Shoot the puck named _Herobrine_.|?|
-|11|**One Man Army**|Win a game against a majority.|?|
-|12|**Do not rush**|Win a game without sprint.|?|
-|13|**Loyalty**|Play ? games with the same team color.|?|
-|14|**Fair Play**|Win a game without hitting members of the opposite team.|?|
+|1|**Necomer**|Play Villager Hockey for the first time.|?||
+|2|**First Contact**|Shoot the puck for the first time.|?||
+|3|**Bad Trade**|Right click a villager.|?||
+|4|**Maneuverer**|Chat with your team.|?||
+|5|**Rowdy**|Hit your own team mates ? times.|?||
+|6|**Dribbling King**|Shoot the puck ? times in a row.|?||
+|7|**Chameleon**|Teamcolors ?|?||
+|9|**Goalkeeper**|?|?||
+|10|**Mythbuster**|Shoot the puck named _Herobrine_.|?||
+|11|**One Man Army**|Win a game against a majority.|?||
+|12|**Do not rush**|Win a game without sprint.|?||
+|13|**Loyalty**|Play ? games with the same team color.|?||
+|14|**Fair Play**|Win a game without hitting members of the opposite team.|?||
 
 ## Villager-Hockey Errungenschaften (Erfolge)
 
