@@ -22,6 +22,7 @@ This is a collection of different ideas for **Achievements**.
 |??|**20**|Earn 20 achievements.|?||
 |??|**30**|Earn 30 achievements.|?||
 
+<!--
 ## Villager-Hockey Errungenschaften (Erfolge)
 
 |Id|Erfolg|Beschreibung|Aufgabe|
@@ -38,3 +39,4 @@ This is a collection of different ideas for **Achievements**.
 |11|**Ein-Mann-Armee**|Gewinne alleine ein Spiel gegen eine große Überzahl an Gegenspielern.|?|
 |12|**Nur keine Eile!**| Gewinne ein Spiel ohne zu sprinten.|?|
 |13|**Treue**|Spiele ? Spiele mit der selben Teamfarbe.|?|
+-->
