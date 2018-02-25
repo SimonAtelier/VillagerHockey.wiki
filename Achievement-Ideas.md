@@ -1,6 +1,6 @@
 This is a collection of different ideas for **Achievements**.
 
-## Achievements
+## Villager-Hockey Achievements
 
 |Id|Achievement|In-game description|Actual requirement|
 |--|--|--|--|
@@ -18,7 +18,7 @@ This is a collection of different ideas for **Achievements**.
 |13|**Loyalty**|Play ? games with the same team color.|?|
 
 
-## VillagerHockey Errungenschaften (Erfolge)
+## Villager-Hockey Errungenschaften (Erfolge)
 **Neuling** Spiele VillagerHockey zum ersten Mal.<br />
 **Der erste Kontakt** Schlage den Puck zum ersten Mal.<br />
 **Schlechter Handel** Führe einen Rechtsklick auf einen Villager aus.<br />
