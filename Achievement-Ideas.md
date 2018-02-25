@@ -16,6 +16,7 @@ This is a collection of different ideas for **Achievements**.
 |11|**One Man Army**|Win a game against a majority.|?|
 |12|**Do not rush**|Win a game without sprint.|?|
 |13|**Loyalty**|Play ? games with the same team color.|?|
+|14|Fair Play|Win a game without hitting members of the opposite team.|?|
 
 ## Villager-Hockey Errungenschaften (Erfolge)
 
