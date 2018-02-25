@@ -9,3 +9,4 @@
 |SI005|**Slow Motion**|Applies a slowness effect to the players of the opposing team.|?|
 |SI006|**The Wall**||?|
 |SI007|**Power Blast**||?|
+|SI008|**Power Boost||?|
