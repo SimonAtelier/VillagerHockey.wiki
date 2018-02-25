@@ -18,6 +18,9 @@ This is a collection of different ideas for **Achievements**.
 |13|**Loyalty**|Play ? games with the same team color.|?||
 |14|**Fair Play**|Win a game without hitting members of the opposite team.|?||
 |15|**Buddies**|Play a game with the same team.|?||
+|??|**10**|Earn 10 achievements.|?||
+|??|**20**|Earn 20 achievements.|?||
+|??|**30**|Earn 30 achievements.|?||
 
 ## Villager-Hockey Errungenschaften (Erfolge)
 
