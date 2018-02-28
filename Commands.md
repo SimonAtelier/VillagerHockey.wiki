@@ -138,3 +138,10 @@ Sets the state of the game to waiting.
 Stops a specified game.
 ### Arguments
 **game:** the name of the game to stop
+
+***
+
+## /vh stats
+Shows the game statistics of a player.
+### Arguments
+**No arguments.**
