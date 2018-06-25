@@ -40,7 +40,7 @@ Adds a team to an existing game.
 
 ## /vh addteamspawn {game} {team}
 Adds a team spawn to an existing team.
-**permission:** vh.setup
+###Permission### vh.setup
 ### Arguments
 **game:** the game that already contains the team<br />
 **team:** the name of the team to add the spawn to<br />
