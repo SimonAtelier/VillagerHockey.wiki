@@ -159,6 +159,6 @@ Stops a specified game.
 
 ## /vh stats
 Shows the game statistics of a player.
-**permission:** vh.setup
+**permission:** vh.base
 ### Arguments
 **No arguments.**
