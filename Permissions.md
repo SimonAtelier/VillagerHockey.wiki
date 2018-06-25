@@ -6,7 +6,7 @@ VillagerHockey Permissions
 |/vh addteamspawn|vh.setup|
 |/vh join|vh.base|
 |/vh kick|vh.admin|
-|/vh leave|
+|/vh leave| NONE
 |/vh list|vh.setup|
 |/vh save|vh.setup|
 |/vh setgoal|vh.setup|
