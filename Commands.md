@@ -19,16 +19,16 @@
 
 ***
 
-## /vh addgame {name}
+## `/vh addgame <name>`
 Creates a new game.
 ### Arguments
-**name:** the name of the new game
+**name** the name of the new game
 ### Permission
 **vh.setup**
 
 ***
 
-## /vh addteam {game} {name} {color}
+## `/vh addteam <game> <name> <color>`
 Adds a team to an existing game.
 ### Arguments
 **game:** the game to add the team to<br />
@@ -40,7 +40,7 @@ Adds a team to an existing game.
 
 ***
 
-## /vh addteamspawn {game} {team}
+## `/vh addteamspawn <game> <team>`
 Adds a team spawn to an existing team.
 ### Arguments
 **game:** the game that already contains the team<br />
@@ -50,7 +50,7 @@ Adds a team spawn to an existing team.
 
 ***
 
-## /vh join {game}
+## `/vh join <game>`
 Join an existing game.
 ### Arguments
 **game:** the name of the game to join
@@ -59,7 +59,7 @@ Join an existing game.
 
 ***
 
-## /vh kick {player} {reason}
+## `/vh kick <player> <reason>`
 Kicks a specified player out of the game.
 ### Arguments
 **player:** the name of the player to kick<br />
@@ -69,8 +69,8 @@ Kicks a specified player out of the game.
 
 ***
 
-## /vh leave
-With this command a player can leave the game. 
+## `/vh leave`
+With this command a player can leave the game.
 ### Arguments
 **No arguments.**
 ### Permission
@@ -78,7 +78,7 @@ With this command a player can leave the game.
 
 ***
 
-## /vh list
+## `/vh list`
 List all games.
 ### Arguments
 **No arguments.**
@@ -87,16 +87,16 @@ List all games.
 
 ***
 
-## /vh save {game}
+## `/vh save <game>`
 Saves a game.
 ### Arguments
-**game:** the name of the game to save 
+**game:** the name of the game to save
 ### Permission
 **vh.setup**
 
 ***
 
-## /vh setgoal {game} {team} {loc}
+## `/vh setgoal <game> <team> <loc>`
 Sets the goal of a team.
 ### Arguments
 **game:** the game containing the team<br />
@@ -108,7 +108,7 @@ Sets the goal of a team.
 
 ***
 
-## /vh setlobby {game}
+## `/vh setlobby <game>`
 Sets the 'Waiting Lobby' of a game.
 ### Arguments
 **game:** the name of the game to set the lobby for
@@ -117,7 +117,7 @@ Sets the 'Waiting Lobby' of a game.
 
 ***
 
-## /vh setminplayers {game} {minplayers}
+## `/vh setminplayers <game> <minplayers>`
 Sets the minimum players needed to start the lobby count down of a specified game.
 ### Arguments
 **game:** the specified game<br />
@@ -127,7 +127,7 @@ Sets the minimum players needed to start the lobby count down of a specified gam
 
 ***
 
-## /vh setplayingtime {game} {playingtime}
+## `/vh setplayingtime <game> <playingtime>`
 Sets the playing time (in seconds) of a specified game.
 ### Arguments
 **game:** the specified game<br />
@@ -137,7 +137,7 @@ Sets the playing time (in seconds) of a specified game.
 
 ***
 
-## /vh setspawner {game}
+## `/vh setspawner <game>`
 Sets the villager spawn location for a specified game.
 ### Arguments
 **game:** the specified game<br />
@@ -146,7 +146,7 @@ Sets the villager spawn location for a specified game.
 
 ***
 
-## /vh help
+## `/vh help`
 Displays the Help.
 ### Arguments
 **No arguments.**
@@ -155,7 +155,7 @@ Displays the Help.
 
 ***
 
-## /vh start {game}
+## `/vh start <game>`
 Sets the state of the game to waiting.
 ### Arguments
 **game:** the name of the game to start
@@ -164,7 +164,7 @@ Sets the state of the game to waiting.
 
 ***
 
-## /vh stop {game}
+## `/vh stop <game>`
 Stops a specified game.
 ### Arguments
 **game:** the name of the game to stop
@@ -173,7 +173,7 @@ Stops a specified game.
 
 ***
 
-## /vh stats
+## `/vh stats`
 Shows the game statistics of a player.
 ### Arguments
 **No arguments.**
