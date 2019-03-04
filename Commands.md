@@ -19,129 +19,129 @@
 
 ## `/vh addgame <name>`
 Creates a new game.
-### Arguments
+#### Arguments
 **name** the name of the new game
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh addteam <game> <name> <color>`
 Adds a team to an existing game.
-### Arguments
+#### Arguments
 **game:** the game to add the team to<br />
 **name:** the name of the team to add<br />
 **color:** the color of the team (see also: [Team Colors](https://github.com/SimonAtelier/Villager_Hockey/wiki/Team-Colors))<br />
 **Example:** `/vh addteam FooArena Yellow YELLOW`
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh addteamspawn <game> <team>`
 Adds a team spawn to an existing team.
-### Arguments
+#### Arguments
 **game:** the game that already contains the team<br />
 **team:** the name of the team to add the spawn to<br />
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh join <game>`
 Join an existing game.
-### Arguments
+#### Arguments
 **game:** the name of the game to join
-### Permission
+#### Permission
 **vh.base**
 
 ## `/vh kick <player> <reason>`
 Kicks a specified player out of the game.
-### Arguments
+#### Arguments
 **player:** the name of the player to kick<br />
 **reason:** the reason displayed to the player
-### Permission
+#### Permission
 **vh.admin**
 
 ## `/vh leave`
 With this command a player can leave the game.
-### Arguments
+#### Arguments
 **No arguments.**
-### Permission
+#### Permission
 **NONE**
 
 ## `/vh list`
 List all games.
-### Arguments
+#### Arguments
 **No arguments.**
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh save <game>`
 Saves a game.
-### Arguments
+#### Arguments
 **game:** the name of the game to save
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh setgoal <game> <team> <loc>`
 Sets the goal of a team.
-### Arguments
+#### Arguments
 **game:** the game containing the team<br />
 **team:** the team to set the goal for<br />
 **loc:** the location id (loc1 or loc2)<br />
 **Example:** `/vh setgoal FooArena Yellow loc1`
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh setlobby <game>`
 Sets the 'Waiting Lobby' of a game.
-### Arguments
+#### Arguments
 **game:** the name of the game to set the lobby for
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh setminplayers <game> <minplayers>`
 Sets the minimum players needed to start the lobby count down of a specified game.
-### Arguments
+#### Arguments
 **game:** the specified game<br />
 **minplayers:** the minimum amount of players needed to start
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh setplayingtime <game> <playingtime>`
 Sets the playing time (in seconds) of a specified game.
-### Arguments
+#### Arguments
 **game:** the specified game<br />
 **playingtime:** the playing time in seconds
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh setspawner <game>`
 Sets the villager spawn location for a specified game.
-### Arguments
+#### Arguments
 **game:** the specified game<br />
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh help`
 Displays the Help.
-### Arguments
+#### Arguments
 **No arguments.**
-### Permission
+#### Permission
 **vh.base**
 
 ## `/vh start <game>`
 Sets the state of the game to waiting.
-### Arguments
+#### Arguments
 **game:** the name of the game to start
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh stop <game>`
 Stops a specified game.
-### Arguments
+#### Arguments
 **game:** the name of the game to stop
-### Permission
+#### Permission
 **vh.setup**
 
 ## `/vh stats`
 Shows the game statistics of a player.
-### Arguments
+#### Arguments
 **No arguments.**
-### Permission
+#### Permission
 **vh.base**
