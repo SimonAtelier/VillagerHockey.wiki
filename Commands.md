@@ -18,8 +18,8 @@
 * [/vh stop](#vh-stop-game)
 
 ### `/vh addgame <name>`
-**Permission:** `vh.setup`
-**Description:**  Creates a new game.
+**Permission:** `vh.setup`\
+**Description:**  Creates a new game.\
 **Arguments:**
 * **name** the name of the new game
 
