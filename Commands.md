@@ -17,16 +17,12 @@
 * [/vh start](#vh-start-game)
 * [/vh stop](#vh-stop-game)
 
-***
-
 ## `/vh addgame <name>`
 Creates a new game.
 ### Arguments
 **name** the name of the new game
 ### Permission
 **vh.setup**
-
-***
 
 ## `/vh addteam <game> <name> <color>`
 Adds a team to an existing game.
@@ -38,8 +34,6 @@ Adds a team to an existing game.
 ### Permission
 **vh.setup**
 
-***
-
 ## `/vh addteamspawn <game> <team>`
 Adds a team spawn to an existing team.
 ### Arguments
@@ -48,16 +42,12 @@ Adds a team spawn to an existing team.
 ### Permission
 **vh.setup**
 
-***
-
 ## `/vh join <game>`
 Join an existing game.
 ### Arguments
 **game:** the name of the game to join
 ### Permission
 **vh.base**
-
-***
 
 ## `/vh kick <player> <reason>`
 Kicks a specified player out of the game.
@@ -67,16 +57,12 @@ Kicks a specified player out of the game.
 ### Permission
 **vh.admin**
 
-***
-
 ## `/vh leave`
 With this command a player can leave the game.
 ### Arguments
 **No arguments.**
 ### Permission
 **NONE**
-
-***
 
 ## `/vh list`
 List all games.
@@ -85,16 +71,12 @@ List all games.
 ### Permission
 **vh.setup**
 
-***
-
 ## `/vh save <game>`
 Saves a game.
 ### Arguments
 **game:** the name of the game to save
 ### Permission
 **vh.setup**
-
-***
 
 ## `/vh setgoal <game> <team> <loc>`
 Sets the goal of a team.
@@ -106,16 +88,12 @@ Sets the goal of a team.
 ### Permission
 **vh.setup**
 
-***
-
 ## `/vh setlobby <game>`
 Sets the 'Waiting Lobby' of a game.
 ### Arguments
 **game:** the name of the game to set the lobby for
 ### Permission
 **vh.setup**
-
-***
 
 ## `/vh setminplayers <game> <minplayers>`
 Sets the minimum players needed to start the lobby count down of a specified game.
@@ -125,8 +103,6 @@ Sets the minimum players needed to start the lobby count down of a specified gam
 ### Permission
 **vh.setup**
 
-***
-
 ## `/vh setplayingtime <game> <playingtime>`
 Sets the playing time (in seconds) of a specified game.
 ### Arguments
@@ -135,16 +111,12 @@ Sets the playing time (in seconds) of a specified game.
 ### Permission
 **vh.setup**
 
-***
-
 ## `/vh setspawner <game>`
 Sets the villager spawn location for a specified game.
 ### Arguments
 **game:** the specified game<br />
 ### Permission
 **vh.setup**
-
-***
 
 ## `/vh help`
 Displays the Help.
@@ -153,8 +125,6 @@ Displays the Help.
 ### Permission
 **vh.base**
 
-***
-
 ## `/vh start <game>`
 Sets the state of the game to waiting.
 ### Arguments
@@ -162,16 +132,12 @@ Sets the state of the game to waiting.
 ### Permission
 **vh.setup**
 
-***
-
 ## `/vh stop <game>`
 Stops a specified game.
 ### Arguments
 **game:** the name of the game to stop
 ### Permission
 **vh.setup**
-
-***
 
 ## `/vh stats`
 Shows the game statistics of a player.
