@@ -26,5 +26,5 @@ For each goal you have to define an area by setting two locations (lower left co
 ***
 
 ## Place Join Sign ##
-First line: vh <br />
+First line: [vh] <br />
 Second line: {game}
