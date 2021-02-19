@@ -16,7 +16,7 @@
 Keep in mind that the goal for the team is the goal the team has to shoot and **NOT** the goal the team keeps.
 So the goal of a team is usually on the opposite side of the spawns.
 For each goal you have to define an area by setting two locations (lower left corner and upper rightcorner) with
-`/vh setgoal`
+C/vh setgoal`
 7. Set the 'Waiting Lobby' location by standing at the specified location and executing `/vh setlobby`.
 8. Set the playing time (in seconds) of the game with `/vh setplayingtime`.
 9. Set the minimum amount of players needed to start the count down of the 'Waiting Lobby' by executing `/vh setminplayers`.
@@ -28,4 +28,4 @@ For each goal you have to define an area by setting two locations (lower left co
 ## Place Join Sign ##
 First line: [vh] <br />
 Second line: {game} <br/>
-! Use /vh save after placing a new join sign !
+! Use  `/vh save` after placing a new join sign !
