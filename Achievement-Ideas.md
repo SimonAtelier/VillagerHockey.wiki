@@ -17,9 +17,16 @@ This is a collection of different ideas for **Achievements**.
 |achievement-goal-one|**Achievement Goal 1**|Unlock a total of 5 achievements|5|
 |achievement-goal-one|**Achievement Goal 1**|Unlock a total of 10 achievements|5|
 |achievement-goal-one|**Achievement Goal 1**|Unlock a total of 20 achievements|5|
+|bad-trade|**Bad Trade**|Right click a villager.|5|
+|maneuverer|**Maneuverer**|Chat with your team.|5|
+|rowdy|**Rowdy**|Hit your own team mates ? times.|5|
+|king-of-dribbling|**King of Dribbling**|Shoot the puck ? times in a row.|5|
+|chameleon|**Chameleon**|Team Colors?|5|
+|mythbuster|**Mythbuster**|Shoot the puck named 'Herobrine'.|5|
 
 ***
 
+<!--
 |Id|Achievement|In-game description|Actual requirement|Note|
 |--|--|--|--|--|
 |1|**Necomer / Newby**|Play Villager Hockey for the first time.|?||
@@ -40,7 +47,7 @@ This is a collection of different ideas for **Achievements**.
 |??|**10**|Earn 10 achievements.|?||
 |??|**20**|Earn 20 achievements.|?||
 |??|**30**|Earn 30 achievements.|?||
-
+-->
 <!--
 ## Villager-Hockey Errungenschaften (Erfolge)
 
