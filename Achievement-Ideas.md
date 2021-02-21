@@ -7,16 +7,16 @@ This is a collection of different ideas for **Achievements**.
 |winner|**Winner**|Win a total of 10 matches.|5|
 |wooden-spoon|**Wooden spoon**|Lose a total of 50 games.|5|
 |heavy-hitter|**Heavy hitter**|Hit the puck 500 times in a single match.|5|
-|first-contact|**First contact**|Hit the puck for the first time|5|
+|first-contact|**First contact**|Hit the puck for the first time.|5|
 |winning-streak|**Winning streak**|Win 10 games in a row.|10|
-|first-time|**First Time**|Play your first match|5|
-|beginner|**Beginner**|Play a total of 10 matches|5|
-|expert|**Expert**|Play a total of 100 matches|20|
-|legend|**Legend**|Play a total of 10000 matches|50|
+|first-time|**First Time**|Play your first match.|5|
+|beginner|**Beginner**|Play a total of 10 matches.|5|
+|expert|**Expert**|Play a total of 100 matches.|20|
+|legend|**Legend**|Play a total of 10000 matches.|50|
 |strong-hold|**Strong hold**|Win 10 matches to zero.|10|
-|achievement-goal-one|**Achievement Goal 1**|Unlock a total of 5 achievements|5|
-|achievement-goal-one|**Achievement Goal 1**|Unlock a total of 10 achievements|5|
-|achievement-goal-one|**Achievement Goal 1**|Unlock a total of 20 achievements|5|
+|achievement-goal-one|**Achievement Goal 1**|Unlock a total of 5 achievements.|5|
+|achievement-goal-one|**Achievement Goal 1**|Unlock a total of 10 achievements.|5|
+|achievement-goal-one|**Achievement Goal 1**|Unlock a total of 20 achievements.|5|
 |bad-trade|**Bad Trade**|Right click a villager.|5|
 |maneuverer|**Maneuverer**|Chat with your team.|5|
 |rowdy|**Rowdy**|Hit your own team mates ? times.|5|
