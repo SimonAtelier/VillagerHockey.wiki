@@ -23,6 +23,12 @@ This is a collection of different ideas for **Achievements**.
 |king-of-dribbling|**King of Dribbling**|Shoot the puck ? times in a row.|5|
 |chameleon|**Chameleon**|Team Colors ?|5|
 |mythbuster|**Mythbuster**|Shoot the puck named 'Herobrine'.|5|
+|one-man-army|**One Man Army**|Win a match against a majority.|5|
+|do-not-rush|**Do not rush**|Win a match without sprint.|10|
+|layalty|**Loyalty**|Play ? matches with the same team color in a row.|5|
+|fair-play|**Fair Play**|Win a match without hitting members of the opposite team.|5|
+|buddies|**Buddies**|Play ? matches with the same team.|?|
+|frozen|**Frozen**|Freeze players.|?|
 
 ***
 
