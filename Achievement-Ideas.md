@@ -26,7 +26,7 @@ This is a collection of different ideas for **Achievements**.
 ***
 
 |Id|Achievement|In-game description|Reward / Points|
-|--|--|--|--|--|
+|--|--|--|--|
 |winner|Winner|Win a total of 10 matches.|5|
 |wooden-spoon|Wooden spoon|Lose a total of 50 games.|5|
 |heavy-hitter|Heavy hitter|Hit the puck 500 times in a single match.|5|
