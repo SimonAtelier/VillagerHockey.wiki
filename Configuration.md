@@ -1,21 +1,47 @@
 ## Default Configuration
 ```yaml
-###################################
-## VILLAGER HOCKEY CONFIGURATION ##
-###################################
+#---------------------------------------------------------------
+#  .oooooo.                          .o88o.  o8o             
+# d8P'  `Y8b                         888 `"  `"'             
+#888           .ooooo.  ooo. .oo.   o888oo  oooo   .oooooooo 
+#888          d88' `88b `888P"Y88b   888    `888  888' `88b  
+#888          888   888  888   888   888     888  888   888  
+#`88b    ooo  888   888  888   888   888     888  `88bod8P'  
+# `Y8bood8P'  `Y8bod8P' o888o o888o o888o   o888o `8oooooo.  
+#                                                 d"     YD  
+#                                                 "Y88888P'  
+#---------------------------------------------------------------
+
+# Scoreboard title
+# type: String
+# The title of the ingame scoreboard
+scoreboard-title: "§eVILLAGER HOCKEY§r"
+
+# Scoreboard server 
+# type: String
+# The server name or adress of your server
+scoreboard-server: "§efoo.your-server.bar§r"
 
 # Chat prefix
 # type: String
 # The chat prefix used for plugin messages
 chat-prefix: "&7[&bVillagerHockey&7]&f"
 
+# Spectator messages enabled
+# type: boolean
+spectator-messages-enabled: true
+
+# Spectator messages radius
+# type: int
+spectator-messages-radius: 100
+
 # Lobby time
 # type: int
 # The time to wait (in seconds) until the game starts (if enough players)
 lobby-time: 60
 
-# Lobby gamemode
-# type: String
+# Lobby gamemode 
+# type: String (possible values: "ADVENTURE", "CREATIVE", "SPECTATOR", "SURVIVAL")
 # The game mode of the waiting lobby
 lobby-gamemode: "ADVENTURE"
 
@@ -26,8 +52,13 @@ auto-balance-enabled: false
 
 # Achievements enabled
 # type: boolean
-# Determines if the achievements features is used or not (used if true)
+# Determines if the achievements features is used or not (used if true; false otherwise)
 achievements-enabled: false
+
+# Cosmetics enabled
+# type: boolean
+# Determines if the cosmetics feature is used or not (used if true; false otherwise)
+cosmetics-enabled: false
 
 # Villager AI
 # type: boolean
@@ -60,6 +91,11 @@ villager-random-names:
 - "Villain"
 - "Wayne"
 
+# Chat with all
+# type: String
+# The label messages to all players should start with
+chat-with-all-label: "!"
+
 # Title configuration
 titles:
   # Goal title
@@ -84,21 +120,6 @@ titles:
     # The time how long the title will stay (in seconds)
     title-stay-time: 2
 
-    # Subtitle Fade-In time
-    # type: int
-    # The time how long the subtitle fade-in should take (in seconds)
-    subtitle-fade-in-time: 1
-
-    # Subtitle Fade-Out time
-    # type: int
-    # The time how long the subtitle fade-out should take (in seconds)
-    subtitle-fade-out-time: 1
-
-    # Subtitle Stay time
-    # type: int
-    # The time how long the subtitle will stay (in seconds)
-    subtitle-stay-time: 2
-
   # Map title
   map:
     # Enable map title
@@ -121,22 +142,7 @@ titles:
     # The time how long the title will stay (in seconds)
     title-stay-time: 2
 
-    # Subtitle Fade-In time
-    # type: int
-    # The time how long the subtitle fade-in should take (in seconds)
-    subtitle-fade-in-time: 1
-
-    # Subtitle Fade-Out time
-    # type: int
-    # The time how long the subtitle fade-out should take (in seconds)
-    subtitle-fade-out-time: 1
-
-    # Subtitle Stay time
-    # type: int
-    # The time how long the subtitle will stay (in seconds)
-    subtitle-stay-time: 2
-
-  # Map title
+  # Win title
   win:
     # Enable win title
     # type: boolean
@@ -156,20 +162,5 @@ titles:
     # Title Stay time
     # type: int
     # The time how long the title will stay (in seconds)
-    title-stay-time: 15
-
-    # Subtitle Fade-In time
-    # type: int
-    # The time how long the subtitle fade-in should take (in seconds)
-    subtitle-fade-in-time: 1
-
-    # Subtitle Fade-Out time
-    # type: int
-    # The time how long the subtitle fade-out should take (in seconds)
-    subtitle-fade-out-time: 1
-
-    # Subtitle Stay time
-    # type: int
-    # The time how long the subtitle will stay (in seconds)
-    subtitle-stay-time: 15
+    title-stay-time: 2
 ```
