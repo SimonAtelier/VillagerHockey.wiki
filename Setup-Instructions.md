@@ -1,3 +1,5 @@
+# IMPORTANT: OLD SETUP INSTRUCTIONS! NOT VALID ANYMORE!
+
 ## Setup plugin
 1. Download the source from Github and compile it into a jar file.
 2. Move the jar file into the plugin folder of your server.
